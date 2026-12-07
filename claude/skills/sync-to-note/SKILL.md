@@ -222,6 +222,16 @@ Rules:
   Write unfinished items as markdown checkboxes, `- [ ] …`, so the next
   session can see them. Tick a prior `- [ ]` item to
   `- [x]` only when this session finished it.
+- Write in plain, simple English. Say what happened in everyday words, and
+  avoid jargon, internal function names, and code-level detail in the main
+  bullets.
+- Under a main bullet, add nested bullets only for key technical details a
+  reader will still need later (how a mechanism works, a constraint or limit,
+  a design decision). Use them sparingly, a few per entry at most. They don't
+  need to be plain English; precise technical terms, names and values are fine
+  here. Include a detail only if it affects a future decision or how the
+  mechanism would be reused. Leave out implementation trivia (formulas, return
+  values, minor edge cases).
 - Links follow the vault's conventions: PRs as `[repo#123](url)`, Slack as
   `[Slack thread](url)`, Jira keys as plain text or the note's existing link
   style. Never a bare URL.

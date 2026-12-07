@@ -179,22 +179,27 @@ return {
         enabled = true,
       },
       picker = {
-        layout = function()
-          if vim.o.columns <= 200 then
-            return {
-              preset = "vertical",
-              layout = { width = 0.9, min_width = 100, backdrop = 80 },
-            }
-          else
-            return {
-              preset = "default",
-              layout = {
-                backdrop = 80,
-                min_width = 200,
-              },
-            }
-          end
-        end,
+        -- Tweak the built-in layouts here rather than in `layout` below:
+        -- snacks skips preset resolution when `layout.layout[1]` is set.
+        layouts = {
+          default = {
+            layout = {
+              backdrop = 80,
+              min_width = 220,
+              height = 0.9,
+              [2] = { max_width = 120 },
+            },
+          },
+          vertical = {
+            layout = {
+              width = 0.9,
+              min_width = 100,
+              height = 0.9,
+              backdrop = 80,
+            },
+          },
+        },
+        layout = function() return vim.o.columns <= 200 and "vertical" or "default" end,
         actions = {
           cycle_win_no_insert = function(picker)
             require("snacks.picker.actions").cycle_win(picker)

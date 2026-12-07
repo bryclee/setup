@@ -35,6 +35,8 @@ return {
       -- call, so it always sees an unlisted buffer and hides the winbar,
       -- with nothing afterward to make it re-check. Work around it by
       -- re-firing FileType for the target window once the file is open.
+      --
+      -- To check if this is still needed, try opening a buffer through Mini Files and see whether the winbar renders.
       local go_in = MiniFiles.go_in
       MiniFiles.go_in = function(go_in_opts)
         local win = MiniFiles.get_explorer_state().target_window

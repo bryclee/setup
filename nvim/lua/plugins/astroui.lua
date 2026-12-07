@@ -25,19 +25,23 @@ return {
       },
       highlights = {
         astrodark = {
-          DiffAdd = { bg = "#2a2544" },
-          DiffDelete = { fg = "#654365", bg = "#231724" },
+          DiffAdd = { bg = "#2a2554" },
+          DiffDelete = {
+            fg = "#654365",
+            bg = "#231724",
+          },
           DiffChange = { bg = "#3f3820" },
         },
         astrolight = {
           DiffAdd = { bg = "#e6f2f8" },
           DiffDelete = {
             -- fg = "#7a7aac",
-            bg = "#d7d8e0",
+            bg = "#e1e2ea",
           },
           DiffChange = { bg = "#f6daf8" },
-          OctoReviewDiffAddText = { bg = "#d6fff0" },
-          OctoReviewDiffDeleteText = { bg = "#e6daf5" },
+          OctoReviewDiffAddText = { bg = "#c3fcfe" },
+          OctoReviewDiffDeleteText = { bg = "#f0b0be" },
+          OctoReviewDiffDelete = { bg = "#efced0" },
           Visual = { bg = "#e7e2fb" },
           SnacksDiffContext = { link = "SnacksPickerPreview" },
           SnacksDiffContextLineNr = { link = "SnacksPickerPreview" },

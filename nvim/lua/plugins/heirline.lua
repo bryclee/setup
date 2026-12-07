@@ -10,6 +10,15 @@ return {
     opts = function(_, opts)
       local status = require "astroui.status"
 
+      -- Octo review diff buffers (left side) are unlisted `octo://` buffers, which AstroNvim hides the winbar for.
+      -- `buffer_matches` only sees the file tail, so wrap the callback and match the full buffer name instead.
+      local orig_disable = opts.opts and opts.opts.disable_winbar_cb
+      opts.opts = opts.opts or {}
+      opts.opts.disable_winbar_cb = function(args)
+        if vim.api.nvim_buf_get_name(args.buf):match "^octo://.*/review/" then return false end
+        return orig_disable and orig_disable(args) or false
+      end
+
       -- Italicize the LSP location (breadcrumbs) in the active winbar; the last child is the breadcrumbs component.
       local active = opts.winbar and opts.winbar[2]
       if active then

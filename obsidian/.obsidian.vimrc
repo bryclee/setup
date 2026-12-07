@@ -73,6 +73,12 @@ nmap <Space>vB :showOutgoingLinks<CR>
 exmap showOutline obcommand outline:open
 nmap <Space>vn :showOutline<CR>
 
+" UI toggles
+exmap toggleStackedTabs obcommand workspace:toggle-stacked-tabs
+nmap <Space>us :toggleStackedTabs<CR>
+exmap toggleReadableLineLength obcommand editor:toggle-readable-line-length
+nmap <Space>uw :toggleReadableLineLength<CR>
+
 " Daily notes
 exmap daily obcommand daily-notes
 nmap <Space>gh :daily<CR>

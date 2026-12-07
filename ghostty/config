@@ -1,6 +1,6 @@
 # https://ghostty.org/docs/config/reference
 
-theme = Sequoia Moonlight Light
+theme = light:Sequoia Moonlight Light,dark:Sequoia Moonlight Dark
 macos-titlebar-style = hidden
 working-directory = ~/Projects
 window-padding-y = 10,0
