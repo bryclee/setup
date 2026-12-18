@@ -22,10 +22,39 @@ brew install ripgrep
 # More installs
 # . ./install/iterm2.osx.sh
 . ./install/fzf.osx.sh
-. ./install/alfred.osx.sh
-. ./install/kitty.osx.sh
+# . ./install/alfred.osx.sh
+# . ./install/kitty.osx.sh
 # Use hammerspoon instead of slate
 # . ./install/slate.osx.sh
 . ./install/nvim.osx.sh
 
 brew install --cask scroll-reverser
+
+# Additional steps
+xcode-select --install
+# install brew
+# fix zsh compinit
+# chmod go-w /opt/homebrew/share
+brew install --cask font-iosevka
+brew install --cask font-symbols-only-nerd-font
+brew install fzf
+brew install tmux
+brew install tmux-fingers
+brew install ripgrep
+brew install --cask ghostty
+brew install gh
+# setup .zshrc_local
+# aerospace
+brew install --cask nikitabobko/tap/aerospace
+# borders (to go with aerospace)
+brew tap FelixKratz/formulae
+# brew trust
+brew install borders
+
+# chrome
+brew install --cask google-chrome
+brew install mise
+brew install lazygit
+brew install --cask obsidian
+brew install --cask spotify
+

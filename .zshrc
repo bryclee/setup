@@ -62,7 +62,7 @@ bindkey -s ^f "tmux-s\n"
 bindkey -s ^o ". cdproject\n"
 
 # Add fzf keybinds if fzf is installed
-hash fzf 2</dev/null && source <(fzf --zsh)
+hash fzf 2>/dev/null && source <(fzf --zsh)
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 [ -f ~/setup/fzf-git.sh/fzf-git.sh ] && source ~/setup/fzf-git.sh/fzf-git.sh
 
@@ -72,3 +72,7 @@ export EDITOR="vi"
 [[ -e ~/.zshrc_local ]] && source ~/.zshrc_local
 source ~/.bash_aliases
 
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/blee/.local/bin:$PATH"

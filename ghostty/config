@@ -24,3 +24,9 @@ quick-terminal-size=1400px,900px
 quick-terminal-position=center
 quick-terminal-animation-duration=0
 quick-terminal-screen=mouse
+
+keybind = unconsumed:shift+up=adjust_selection:up
+keybind = unconsumed:shift+down=adjust_selection:down
+keybind = unconsumed:shift+left=adjust_selection:left
+keybind = unconsumed:shift+right=adjust_selection:right
+
