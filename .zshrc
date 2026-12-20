@@ -72,4 +72,4 @@ export EDITOR="vi"
 [[ -e ~/.zshrc_local ]] && source ~/.zshrc_local
 source ~/.bash_aliases
 
-eval "$(mise activate zsh)"
+type mise &>/dev/null && eval "$(mise activate zsh)"
