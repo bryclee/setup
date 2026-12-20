@@ -20,9 +20,6 @@ mkdir sources
 # Run the link script to link vim and other rc files
 . ./link.sh
 
-# Install vim plugins with vim-plug and then quit
-vi +PlugInstall +qall
-
 set +x
 
 # Add custom tmux-256color to support italics in tmux

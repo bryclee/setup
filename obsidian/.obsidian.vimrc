@@ -51,9 +51,15 @@ nmap <Space>tr :toggleRightSidebar<CR>
 
 " Task status symbols
 exmap taskStatusInProgress obcommand obsidian-tasks-plugin:set-status-symbol-to-/
-nmap <Space>tsi :taskStatusInProgress<CR>
+nmap <Space>ts/ :taskStatusInProgress<CR>
 exmap taskStatusCancelled obcommand obsidian-tasks-plugin:set-status-symbol-to--
-nmap <Space>tsc :taskStatusCancelled<CR>
+nmap <Space>ts- :taskStatusCancelled<CR>
+exmap taskStatusWaiting obcommand obsidian-tasks-plugin:set-status-symbol-to-t
+nmap <Space>tst :taskStatusWaiting<CR>
+exmap taskStatusDelegated obcommand obsidian-tasks-plugin:set-status-symbol-to->
+nmap <Space>ts> :taskStatusDelegated<CR>
+nmap <Space>tt- :s/-<space>\[.\]/-<space>[-]<CR>:noh<CR>
+nmap <Space>tt/ :s/-<space>\[.\]/-<space>[\/]<CR>:noh<CR>
 
 " View commands
 exmap showExplorer obcommand notebook-navigator:open
@@ -66,6 +72,12 @@ exmap showOutgoingLinks obcommand outgoing-link:open
 nmap <Space>vB :showOutgoingLinks<CR>
 exmap showOutline obcommand outline:open
 nmap <Space>vn :showOutline<CR>
+
+" UI toggles
+exmap toggleStackedTabs obcommand workspace:toggle-stacked-tabs
+nmap <Space>us :toggleStackedTabs<CR>
+exmap toggleReadableLineLength obcommand editor:toggle-readable-line-length
+nmap <Space>uw :toggleReadableLineLength<CR>
 
 " Daily notes
 exmap daily obcommand daily-notes

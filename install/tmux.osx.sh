@@ -1,5 +1,5 @@
 brew install tmux
-brew install reattach-to-user-namespace
+brew install tmux-fingers
 
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 

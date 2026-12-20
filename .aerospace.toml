@@ -1,6 +1,8 @@
 # Place a copy of this config to ~/.aerospace.toml
 # After that, you can edit ~/.aerospace.toml to your liking
 
+config-version = 2
+
 # You can use it to add commands that run after login to macOS user session.
 # 'start-at-login' needs to be 'true' for 'after-login-command' to work
 # Available commands: https://nikitabobko.github.io/AeroSpace/commands
@@ -12,7 +14,7 @@ after-login-command = []
 after-startup-command = [
   # 'exec-and-forget borders active_color=0xffffa9d8 inactive_color=0xff694d54 width=6.0'
   # 'exec-and-forget borders active_color="gradient(top_left=0xffff55aa,bottom_right=0xffffaa55)" inactive_color=0xff694d54 width=4.0'
-  'exec-and-forget borders active_color="gradient(top_left=0xff29bdff,bottom_right=0xff12dfe3)" inactive_color=0xff694d54 width=5.0'
+  'exec-and-forget borders active_color="gradient(top_left=0xff29bdff,bottom_right=0xff12dfe3)" inactive_color=0xff694d54 width=3.0'
 ]
 
 # Start AeroSpace at login
@@ -61,12 +63,12 @@ preset = 'qwerty'
 #                 Monitor pattern is the same as for 'workspace-to-monitor-force-assignment'.
 #                 See: https://nikitabobko.github.io/AeroSpace/guide#assign-workspaces-to-monitors
 [gaps]
-inner.horizontal = 9 
-inner.vertical =   9
-outer.left =       6
+inner.horizontal = 6 
+inner.vertical =   6
+outer.left =       4
 outer.bottom =     4
 outer.top =        4
-outer.right =      6
+outer.right =      4
 
 # 'main' binding mode declaration
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
@@ -92,7 +94,12 @@ outer.right =      6
 # See: https://nikitabobko.github.io/AeroSpace/commands#exec-and-forget
 # You can uncomment the following lines to open up terminal with alt + enter shortcut (like in i3)
 # alt-t = 'exec-and-forget open -n ~/Applications/WezTerm.app'
-alt-t = 'exec-and-forget bash -c "pgrep -x iTerm2 > /dev/null && osascript -e \"tell application \\\"iTerm\\\" to create window with default profile\" || open /Applications/iTerm.app"'
+# alt-t = 'exec-and-forget bash -c "pgrep -x iTerm2 > /dev/null && osascript -e \"tell application \\\"iTerm\\\" to create window with default profile\" || open /Applications/iTerm.app"'
+# Ghostty version (kept for reference):
+# Uses Ghostty's native AppleScript support instead of `open -na`, which
+# spawns a second blank window when Ghostty is already running.
+alt-t = 'exec-and-forget osascript -e "tell application \"Ghostty\" to new window"'
+
 alt-b = 'exec-and-forget open -n /Applications/Google\ Chrome.app'
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#layout

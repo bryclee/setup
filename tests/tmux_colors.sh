@@ -1,0 +1,2 @@
+# shows all tmux theme colors in the statusline
+tmux display-message -d 0 '#[bg=themeblack,fg=themewhite] bk #[bg=themewhite,fg=themeblack] wh #[bg=themelightgrey,fg=themewhite] lg #[bg=themedarkgrey,fg=themeblack] dg #[bg=themegreen,fg=themeblack] gr #[bg=themeyellow,fg=themeblack] yl #[bg=themered,fg=themeblack] rd #[bg=themeblue,fg=themeblack] bl #[bg=themecyan,fg=themeblack] cy #[bg=thememagenta,fg=themeblack] mg #[default]'
