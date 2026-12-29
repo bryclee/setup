@@ -20,7 +20,7 @@ i = "serifed-flat-tailed"
 l = "serifed-flat-tailed"
 
 [buildPlans.IosevkaCustom.weights.Regular]
-shape = 400
+shape = 430
 menu = 400
 css = 400
 
