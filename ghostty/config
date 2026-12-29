@@ -4,6 +4,7 @@ theme = light:Sequoia Moonlight Light,dark:Sequoia Moonlight Dark
 macos-titlebar-style = hidden
 working-directory = ~/Projects
 window-padding-y = 10,0
+font-family = Iosevka Custom
 font-family = Iosevka
 font-size = 14
 cursor-style-blink = false
