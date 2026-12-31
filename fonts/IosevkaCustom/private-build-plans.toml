@@ -21,7 +21,7 @@ f = "serifless"
 l = "serifed-flat-tailed"
 
 [buildPlans.IosevkaCustom.weights.Regular]
-shape = 430
+shape = 400
 menu = 400
 css = 400
 
@@ -31,7 +31,7 @@ menu = 700
 css = 700
 
 [buildPlans.IosevkaCustom.widths.Normal]
-shape = 548
+shape = 500
 menu = 5
 css = "normal"
 
