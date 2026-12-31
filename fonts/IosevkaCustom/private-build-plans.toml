@@ -9,14 +9,15 @@ exportGlyphNames = false
 eight = "crossing-asymmetric"
 zero = "oval-dotted"
 t = "bent-hook"
+m = "flat-top-serifless"
 braille-dot = "round"
 lig-neq = "slightly-slanted"
 lig-equal-chain = "with-notch"
 
 [buildPlans.IosevkaCustom.variants.upright]
-a = "double-storey-flat-bottom-serifless"
+# a = "double-storey-flat-bottom-serifless"
 f = "serifless"
-i = "serifed-flat-tailed"
+# i = "serifed-flat-tailed"
 l = "serifed-flat-tailed"
 
 [buildPlans.IosevkaCustom.weights.Regular]
